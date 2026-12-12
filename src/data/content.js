@@ -1,4 +1,4 @@
-const GH = "https://github.com/RanggaDN"; // ganti USERNAME dengan username GitHub-mu
+const GH = "https://github.com/RanggaDN"; // ganti RanggaDN dengan username GitHub-mu
 // Tombol "Lihat proyek" disembunyikan: baris github di tiap kartu diberi tanda //.
 // Setelah repo dibuat, hapus tanda // di depan baris github untuk menampilkannya.
 
